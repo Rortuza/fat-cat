@@ -1,0 +1,39 @@
+body {
+    text-align: center;
+    background: #fff3d7;
+    font-family: Arial, sans-serif;
+    padding-top: 40px;
+}
+
+h1 {
+    color: #4c3d3d;
+    font-size: 32px;
+}
+
+#chonkButton {
+    background: none;
+    border: none;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+#chonkButton img {
+    width: 140px;
+    transition: transform 0.2s;
+}
+
+#chonkButton img:hover {
+    transform: scale(1.12);
+}
+
+#catContainer img {
+    margin-top: 20px;
+    width: 320px;
+    border-radius: 14px;
+    animation: fadeIn 0.4s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0 }
+    to { opacity: 1 }
+}
